@@ -27,9 +27,11 @@ terraform apply
 ## Trigger the scale-out
 
 To Start the stress load (runs until you stop it):
+
    ```bash
    sudo systemctl start cpu-stress
    ```
+     
      ```bash
    python3 /opt/cpu-stress/stress.py --duration 600
    ```
